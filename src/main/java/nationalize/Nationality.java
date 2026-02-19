@@ -1,6 +1,8 @@
 package nationalize;
 
 import com.google.gson.annotations.SerializedName;
+import org.apache.commons.lang3.builder.ReflectionToStringBuilder;
+import org.apache.commons.lang3.builder.ToStringStyle;
 
 import java.util.List;
 
@@ -50,6 +52,7 @@ public class Nationality {
         public Country(String countryId, float probability) {
             this.countryId = countryId;
             this.probability = probability;
+
         }
 
         public String getCountryId() {
